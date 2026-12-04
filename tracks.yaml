@@ -17,9 +17,11 @@ tracks:
     - git-bloom-generate -y rosdynrpm --prefix release/:{ros_distro} :{ros_distro}
       -i :{release_inc} --require-os fedora rhel
     devel_branch: master
+    last_release: v1.4.0
+    last_version: 1.4.0
     name: gz_ecm_battery_plugin
     patches: null
-    release_inc: 0
+    release_inc: '1'
     release_repo_url: git@github.com:rponguil/gz_ecm_battery_plugin-release.git
     release_tag: v:{version}
     ros_distro: jazzy
