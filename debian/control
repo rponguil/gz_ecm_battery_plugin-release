@@ -1,0 +1,12 @@
+Source: ros-jazzy-gz-ecm-battery-plugin
+Section: misc
+Priority: optional
+Maintainer: "Ronald Ponguillo-Intriago" <ronald.ponguilloi@ug.edu.ec>
+Build-Depends: debhelper (>= 9.0.0), ros-jazzy-ament-cmake, ros-jazzy-gz-common-vendor, ros-jazzy-gz-msgs-vendor, ros-jazzy-gz-plugin-vendor, ros-jazzy-gz-sim-vendor, ros-jazzy-gz-transport-vendor, ros-jazzy-ros-workspace
+Homepage: https://index.ros.org/p/gz_ecm_battery_plugin/#jazzy
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-gz-ecm-battery-plugin
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-gz-common-vendor, ros-jazzy-gz-msgs-vendor, ros-jazzy-gz-plugin-vendor, ros-jazzy-gz-sim-vendor, ros-jazzy-gz-transport-vendor, ros-jazzy-ros-workspace
+Description: Gazebo Sim battery plugin implementing an Equivalent-Circuit Model (ESC, Plett 2015) with up to two RC polarization branches and hysteresis, for a cell or a series/parallel pack, with a CC-CV charger and a low-voltage cutoff -- a drop-in, chemistry-agnostic alternative to the stock LinearBatteryPlugin for any Gazebo model.
